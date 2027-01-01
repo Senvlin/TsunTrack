@@ -35,7 +35,7 @@ jobs:
 
     environment:
       name: pypi
-      url: https://pypi.org/p/YOURPROJECT
+      url: https://pypi.org/p/tsuntrack/
 
     steps:
       - name: Retrieve release distributions
